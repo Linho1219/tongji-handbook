@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { contents } from './contents'
 
 export default defineConfig({
   title: '同济学生手册',
@@ -28,7 +29,12 @@ export default defineConfig({
       linkLabel: '返回首页',
     },
     footer: {
-      message: '本站内容基于 2026 年 8 月版《同济大学学生手册》整理，版权归原作者所有，任何事项请以校方原版为准',
+      message:
+        '本站内容基于 2026 年 8 月版《同济大学学生手册》整理，版权归原作者所有，任何事项请以校方原版为准',
     },
+    sidebar: contents.map((item) => ({
+      text: item.replace(/^(?:同济大学)?(?:学生|本科生)?/, ''),
+      link: `/contents/${item}`,
+    })),
   },
 })

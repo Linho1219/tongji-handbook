@@ -15,3 +15,13 @@ hero:
 ---
 
 ## 目录
+
+<ul>
+  <li v-for="item in contents">
+    <a :href="`/contents/${item}`">{{ item }}</a>
+  </li>
+</ul>
+
+<script setup>
+import { contents } from './.vitepress/contents'
+</script>
