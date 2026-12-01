@@ -1,5 +1,5 @@
 import { defineConfig } from 'vitepress'
-import { contents } from './contents'
+import { contents } from './contents.ts'
 
 export default defineConfig({
   title: '同济学生手册',

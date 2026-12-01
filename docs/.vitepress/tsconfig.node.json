@@ -1,0 +1,13 @@
+{
+  "extends": "@tsconfig/node26/tsconfig.json",
+  "include": ["config.ts", "node/**/*", "node/modules.d.ts"],
+  "compilerOptions": {
+    "noEmit": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": ["node"],
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true
+  }
+}

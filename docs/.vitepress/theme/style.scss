@@ -1,0 +1,127 @@
+:root {
+  --vp-font-family-base:
+    'Punctuation SC', 'HarmonyOS Sans', 'PingFang SC', 'HarmonyOS Sans SC', 'MiSans',
+    'Noto Sans CJK SC', 'Noto Sans SC', 'Heiti SC', 'Microsoft YaHei UI', ui-sans-serif, system-ui,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --vp-font-family-mono:
+    'JetBrains Mono', ui-monospace, 'Sarasa Term SC', 'Iosevka', 'Menlo', 'Monaco', 'Consolas',
+    'Liberation Mono', 'Courier New', monospace;
+
+  --vp-c-blue-1: #1b558f;
+  --vp-c-blue-2: #5583b7;
+  --vp-c-blue-3: #1b558f;
+  --vp-c-text-1: #313233;
+
+  --vp-c-brand-1: var(--vp-c-blue-1);
+  --vp-c-brand-2: var(--vp-c-blue-2);
+  --vp-c-brand-3: var(--vp-c-blue-3);
+
+  --vp-button-alt-bg: white;
+}
+
+.dark {
+  --vp-c-blue-1: #a5c5e5;
+  --vp-c-blue-2: #5b90cd;
+  --vp-c-blue-3: #1d5c9b;
+
+  --vp-c-gutter: #27272b;
+  --vp-c-bg: #191b1d;
+  --vp-c-bg-alt: #161718;
+  --vp-c-bg-elv: #202327;
+  --vp-c-bg-soft: #202327;
+  --vp-c-text-1: #e2e2e2;
+
+  --vp-home-hero-name-color: white;
+  --vp-button-alt-bg: #32363f;
+}
+
+::selection {
+  background-color: #3468b238;
+  .dark & {
+    background-color: #9bbfe042;
+  }
+}
+
+.VPHero {
+  --bg-src: url('./images/light-hero-bg.webp');
+  --gradient-color: #fff5;
+  background:
+    linear-gradient(var(--gradient-color), var(--vp-c-bg)),
+    var(--bg-src) no-repeat center / cover;
+  .dark & {
+    --bg-src: url('./images/dark-hero-bg.webp');
+    --gradient-color: #0002;
+    .heading {
+      text-shadow: #000 0px 0px 30px;
+    }
+  }
+}
+
+.vp-doc {
+  text-spacing-trim: trim-start;
+
+  h1 {
+    margin-bottom: 16px;
+  }
+  h5,
+  h6 {
+    margin: 16px 0;
+  }
+
+  h1,
+  h2 {
+    text-align: center;
+  }
+  center,
+  h1,
+  h2 {
+    text-spacing-trim: normal;
+  }
+
+  blockquote,
+  li {
+    p {
+      margin: 8px 0;
+    }
+  }
+  blockquote,
+  .custom-block {
+    .code-block {
+      margin: 16px 0;
+      font-size: 16px;
+    }
+    ul,
+    ol {
+      margin: 8px 0;
+    }
+  }
+
+  p {
+    max-width: 100%;
+  }
+
+  a {
+    font-weight: inherit;
+  }
+
+  li ol {
+    list-style: lower-roman;
+  }
+  li li ol {
+    list-style: lower-latin;
+  }
+  li li li ol {
+    list-style: lower-greek;
+  }
+
+  li ul {
+    list-style: circle;
+  }
+  li li ul {
+    list-style: square;
+  }
+
+  li::marker {
+    color: var(--vp-c-text-2);
+  }
+}

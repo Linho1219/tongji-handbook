@@ -9,8 +9,11 @@
     "format": "prettier --write ."
   },
   "devDependencies": {
+    "@tsconfig/node26": "^26.0.2",
+    "@vue/tsconfig": "^0.9.1",
     "prettier": "^3.10.1",
     "sass-embedded": "^1.108.2",
+    "vite": "^8.4.0",
     "vitepress": "2.0.0-alpha.21",
     "vue": "3.5.46"
   }
