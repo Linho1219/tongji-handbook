@@ -12,6 +12,8 @@
   --vp-c-blue-3: #1b558f;
   --vp-c-text-1: #313233;
 
+  --vp-sidebar-width: 21rem;
+
   --vp-c-brand-1: var(--vp-c-blue-1);
   --vp-c-brand-2: var(--vp-c-blue-2);
   --vp-c-brand-3: var(--vp-c-blue-3);
@@ -63,19 +65,29 @@
   h1 {
     margin-bottom: 16px;
   }
+
   h5,
   h6 {
     margin: 16px 0;
   }
 
   h1,
-  h2 {
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     text-align: center;
   }
+
   center,
   h1,
   h2 {
     text-spacing-trim: normal;
+  }
+
+  h1 ~ p > strong {
+    color: var(--vp-c-brand-1);
   }
 
   blockquote,
@@ -123,5 +135,11 @@
 
   li::marker {
     color: var(--vp-c-text-2);
+  }
+
+  table {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
   }
 }

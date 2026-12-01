@@ -1,5 +1,7 @@
 import { defineConfig } from 'vitepress'
 import { contents } from './contents.ts'
+import mdPangu from './pangu.ts'
+import pangu from 'pangu'
 
 export default defineConfig({
   title: '同济学生手册',
@@ -8,10 +10,10 @@ export default defineConfig({
   cleanUrls: true,
   themeConfig: {
     search: { provider: 'local' },
-    outline: { label: '本页大纲' },
+    outline: { level: [2, 3], label: '本页大纲' },
     socialLinks: [{ icon: 'github', link: 'https://github.com/Linho1219/tongji-handbook' }],
     editLink: {
-      pattern: 'https://github.com/Linho1219/tongji-handbook/blob/main/:path?plain=1',
+      pattern: 'https://github.com/Linho1219/tongji-handbook/blob/main/docs/:path?plain=1',
       text: '在 GitHub 上查看此页',
     },
     docFooter: {
@@ -33,8 +35,18 @@ export default defineConfig({
         '本站内容基于 2026 年 8 月版《同济大学学生手册》整理，版权归原作者所有，任何事项请以校方原版为准',
     },
     sidebar: contents.map((item) => ({
-      text: item.replace(/^(?:同济大学)?(?:学生|本科生)?/, ''),
+      text: pangu.spaceText(
+        item
+          .replace(/^(?:同济大学)?(?:学生|本科生)?/, '')
+          .replace(/（/g, '(')
+          .replace(/）/g, ')'),
+      ),
       link: `/contents/${item}`,
     })),
+  },
+  markdown: {
+    config: (md) => {
+      md.use(mdPangu)
+    },
   },
 })
