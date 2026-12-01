@@ -42,9 +42,9 @@ iPhone6s 或以上机型，iOS14.5 或更新版本系统。
 
 ## 三、安卓手机终端要求及支持型号
 
-1. 手机具有 NFC 功能，安卓手机终端仅支持 1 张NFC 虚拟卡，如已有卡请点击“卡片”菜单，根据提示申请退卡，退卡过程1 分钟。
+1. 手机具有 NFC 功能，安卓手机终端仅支持 1 张 NFC 虚拟卡，如已有卡请点击“卡片”菜单，根据提示申请退卡，退卡过程 1 分钟。
 
-2. 具体支持型号查询网址：https://spa-prod-1255822635.cos.ap-shanghai.myqcloud.com/wind/nfc-device-sptcc.html。
+2. 具体支持型号查询网址：<https://spa-prod-1255822635.cos.ap-shanghai.myqcloud.com/wind/nfc-device-sptcc.html>。
 
 ## 四、安卓手机终端开通步骤
 
