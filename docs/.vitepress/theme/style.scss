@@ -143,3 +143,10 @@
     margin-right: auto;
   }
 }
+
+@media screen and (max-width: 688px) {
+  .VPDoc {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}

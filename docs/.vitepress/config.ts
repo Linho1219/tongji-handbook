@@ -8,6 +8,10 @@ export default defineConfig({
   description: '非官方同济大学学生手册电子化网站',
   lang: 'zh-CN',
   cleanUrls: true,
+  head: [
+    ['meta', { name: 'darkreader-lock' }],
+    ['meta', { name: 'color-scheme', content: 'dark light' }],
+  ],
   themeConfig: {
     search: { provider: 'local' },
     outline: { level: [2, 3], label: '本页大纲' },
